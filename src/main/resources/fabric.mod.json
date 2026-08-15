@@ -1,0 +1,38 @@
+{
+	"schemaVersion": 1,
+	"id": "real-double-ender-chest",
+	"version": "${version}",
+	"name": "Double Ender Chest",
+	"description": "Adds double ender chest",
+	"authors": [
+		"SkyBuilder1717"
+	],
+	"icon": "assets/double-ender-chest/icon.png",
+	"environment": "*",
+	"entrypoints": {
+		"main": [
+			"ru.skybuilder1717.doubleender.DoubleEnderChest"
+		],
+		"modmenu": [
+			"ru.skybuilder1717.doubleender.client.ModMenuIntegration"
+		],
+		"client": [
+			"ru.skybuilder1717.doubleender.client.DoubleEnderChestClient"
+		]
+	},
+	"mixins": [
+		"double-ender-chest.mixins.json",
+		{
+			"config": "double-ender-chest.client.mixins.json",
+			"environment": "client"
+		}
+	],
+	"depends": {
+		"fabricloader": ">=0.19.3",
+		"minecraft": "~26.2",
+		"java": ">=25",
+		"fabric-api": "*",
+		"cloth-config": "*",
+		"modmenu": "*"
+	}
+}

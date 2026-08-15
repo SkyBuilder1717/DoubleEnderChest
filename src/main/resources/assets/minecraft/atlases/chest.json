@@ -1,0 +1,19 @@
+{
+  "sources": [
+    {
+      "type": "single",
+      "resource": "minecraft:entity/chest/ender",
+      "sprite": "minecraft:entity/chest/ender"
+    },
+    {
+      "type": "single",
+      "resource": "double-ender-chest:entity/chest/ender_left",
+      "sprite": "double-ender-chest:entity/chest/ender_left"
+    },
+    {
+      "type": "single",
+      "resource": "double-ender-chest:entity/chest/ender_right",
+      "sprite": "double-ender-chest:entity/chest/ender_right"
+    }
+  ]
+}
