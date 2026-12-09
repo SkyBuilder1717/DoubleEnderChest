@@ -5,7 +5,13 @@
 	"name": "Double Ender Chest",
 	"description": "Adds double ender chest",
 	"authors": [
-		"SkyBuilder1717"
+		{
+			"name": "SkyBuilder1717",
+			"contact": {
+				"homepage": "https://skybuilder1717.ru",
+				"sources": "https://github.com/SkyBuilder1717/DoubleEnderChest"
+			}
+		}
 	],
 	"icon": "assets/double-ender-chest/icon.png",
 	"environment": "*",
@@ -27,12 +33,14 @@
 			"environment": "client"
 		}
 	],
-	"depends": {
-		"fabricloader": ">=0.19.3",
-		"minecraft": "~26.3",
-		"java": ">=25",
+	"suggests": {
 		"fabric-api": "*",
 		"cloth-config": "*",
 		"modmenu": "*"
+	},
+	"depends": {
+		"fabricloader": ">=0.20.1",
+		"minecraft": "~26.3",
+		"java": ">=25"
 	}
 }
