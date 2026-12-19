@@ -72,10 +72,10 @@ jar {
 	}
 }
 
-tasks.named("jar") {
-	archiveFileName = "DoubleEnderChest-${version}-${minecraft_version}.jar"
+tasks.withType(AbstractArchiveTask).configureEach {
+	archiveBaseName.set("DoubleEnderChest-${project.name}")
+	archiveVersion.set("${mod_version}+${minecraft_version}")
 }
-
 // configure the maven publication
 publishing {
 	publications {
